@@ -42,7 +42,7 @@
       "type": "text",
       "title": "About Me",
       "visible": true,
-      "body": "I have 12 years of teaching experience in undergraduate and postgraduate Mathematics. My classes focus on hands-on learning: every concept is followed by a small project.\n\nOutside the classroom I mentor student teams for hackathons and coordinate the department's AI club.",
+      "body": "I have 17 years of teaching experience in undergraduate and postgraduate Mathematics. My classes focus on hands-on learning: every concept is followed by a small project.\n\nOutside the classroom I mentor student teams for hackathons and coordinate the department's AI club.",
       "items": []
     },
     {
@@ -71,8 +71,8 @@
         {
           "title": "Assistant Professor",
           "subtitle": "Previous College",
-          "period": "2013 - 2019",
-          "description": "Taught programming in C, Java and Python to first- and second-year students."
+          "period": "2008 - 2012",
+          "description": "Matrices and Differential calculus,Integral Calculus and Differentail Equation and Linear Algebra ."
         }
       ]
     },
@@ -84,15 +84,15 @@
       "body": "",
       "items": [
         {
-          "title": "Ph.D. in Computer Science",
-          "subtitle": "University Name",
+          "title": "Ph.D. in Mathematics",
+          "subtitle": "GHRU Amaravti",
           "period": "2018",
-          "description": "Thesis on adaptive learning systems."
+          "description": "Thesis on Developing Numerical method by Heat and Vibration Problems"
         },
         {
-          "title": "M.Tech in Computer Science",
-          "subtitle": "University Name",
-          "period": "2012",
+          "title": "M.Sc in Mathematics",
+          "subtitle": "North Maharashtra University, Jalgaon",
+          "period": "2008",
           "description": ""
         }
       ]
@@ -105,7 +105,7 @@
       "body": "",
       "items": [
         {
-          "title": "Machine Learning",
+          "title": "Mathematics",
           "description": "Supervised and unsupervised learning with weekly Python labs.",
           "link": "",
           "tags": [
